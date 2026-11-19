@@ -1,0 +1,40 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 1.1rem var(--space-lg);
+  background: linear-gradient(180deg, rgba(14, 20, 18, 0.72), transparent);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.03em;
+}
+
+.nav {
+  display: flex;
+  gap: 1.25rem;
+  font-size: var(--text-sm);
+  color: var(--color-paper-muted);
+}
+
+.nav a {
+  transition: color 200ms var(--ease-out);
+}
+
+.nav a:hover {
+  color: var(--color-paper);
+}
+
+@media (min-width: 900px) {
+  .header {
+    padding-inline: clamp(2rem, 6vw, 5rem);
+  }
+}
