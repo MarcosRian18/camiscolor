@@ -1,7 +1,6 @@
 import { Gallery } from '@/features/home/components/Gallery'
 import { Hero } from '@/features/home/components/Hero'
-import { SiteFooter } from '@/features/site-shell/components/SiteFooter'
-import { SiteHeader } from '@/features/site-shell/components/SiteHeader'
+import { SiteFooter, SiteHeader } from '@/features/site-shell'
 
 export function HomePage() {
   return (

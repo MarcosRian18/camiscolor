@@ -1,0 +1,15 @@
+---
+description: Convenções do repo Vite local (experimento, não o produto)
+globs: src/**/*.{ts,tsx,css}
+alwaysApply: false
+---
+
+# Repo Vite local (experimento)
+
+Só aplica ao código **deste** repositório, não ao Lovable.
+
+- Feature folders: `features/*/components`, dados em `features/*/data`, shared em `shared/`.
+- Alias `@/`; exports nomeados; CSS Modules ao lado do componente.
+- Tokens *pigment studio* em `src/app/styles/tokens.css` (ink / paper / pigment / teal).
+- Copy e comentários de UI em pt-BR; código em inglês.
+- Se a tarefa for do **produto final**, editar via Lovable — não portar cegamente este tema para lá.

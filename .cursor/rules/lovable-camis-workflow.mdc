@@ -1,0 +1,16 @@
+---
+description: Como iterar o site Camiscolor pelo Lovable MCP
+alwaysApply: true
+---
+
+# Workflow Lovable (Camis)
+
+O agente Lovable edita o sandbox; no Cursor não se patcha o código do produto diretamente.
+
+1. Confirmar projeto: `get_project` / `list_projects` no workspace `7df8eb888d5670458672`.
+2. Mudança ambígua ou arriscada → `send_message` com `plan_mode=true` antes de codar.
+3. Uma intenção por `send_message`: tela + elemento + resultado esperado.
+4. Após a resposta → `get_message`, depois `get_diff`. Só então afirmar que está feito.
+5. Instruções recorrentes → `set_project_knowledge` (não repetir em todo prompt).
+6. Schema/DB/connectors → via Lovable; não editar migrations geradas à mão.
+7. Preview é a verdade visual; reply do agente sozinho não basta.
