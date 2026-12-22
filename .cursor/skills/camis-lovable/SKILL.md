@@ -20,7 +20,7 @@ description: Itera o site Camiscolor pelo Lovable MCP (edits, conteúdo, preview
 4. `get_message` até terminal; depois `get_diff` (e `read_source_code_file` se o diff não bastar).
 5. Entregar o que mudou + link do preview.
 
-## Onde mexer (no código Lovable)
+## Onde mexer
 
 | Objetivo | Onde |
 |---|---|
@@ -29,7 +29,9 @@ description: Itera o site Camiscolor pelo Lovable MCP (edits, conteúdo, preview
 | Shell (header/footer) | `src/components/site/*` |
 | Páginas | `src/routes/*` |
 | Validação de forms | `src/lib/forms.ts` |
-| Regras do agente Lovable | `AGENTS.md` + project knowledge |
+| Regras | `AGENTS.md` + Lovable project knowledge |
+
+Este repo GitHub/Vercel **é** o app Noite de Estrelas. Deploy: push em `main` → https://camiscolor.vercel.app. Se editar só no Lovable, sincronize o código de volta a este repo antes do deploy.
 
 ## Regras de pedido
 

@@ -1,15 +1,14 @@
 ---
-description: Identidade do produto Camiscolor e fonte da verdade (Lovable)
+description: Identidade do produto Camiscolor (código Lovable no GitHub/Vercel)
 alwaysApply: true
 ---
 
 # Camiscolor — produto
 
-- **Fonte da verdade:** projeto Lovable `18e5029a-7781-45d0-947f-26f7a57be70e` (nome interno "Hue And Layout Library"). Preview: `https://id-preview--18e5029a-7781-45d0-947f-26f7a57be70e.lovable.app`.
-- Este repo Vite local é experimento paralelo (*pigment studio*). Não use seus tokens/copy como padrão do produto salvo pedido explícito.
-- Stack do produto: TanStack Start, React 19, Tailwind 4, shadcn/ui, Bun.
-- Design: **Noite de Estrelas** — dark-first, plum/rose/teal/gold/lavender; fontes Unbounded + Manrope + Caveat.
-- UI e copy em **pt-BR**; identificadores de código em inglês.
-- Conteúdo (artista, obras, produtos, commissions, socials) só em `src/data/site.ts` no Lovable.
-- MVP front-only: forms zod + mensagem de sucesso demo; sem auth/pagamentos até pedido.
+- Fonte do produto: este repo GitHub (`MarcosRian18/camiscolor`) espelha o design **Noite de Estrelas** do Lovable.
+- Lovable project: `18e5029a-7781-45d0-947f-26f7a57be70e` — edições visuais preferencialmente via MCP `send_message`.
+- Stack: TanStack Start + React 19 + Tailwind 4 + shadcn/ui (`src/components/ui`).
+- Conteúdo em `src/data/site.ts`; tokens em `src/styles.css`.
+- UI pt-BR; marca **camiscolor** em minúsculas.
+- Deploy: Vercel `camiscolor.vercel.app` (framework tanstack-start).
 - Não é Laravel / PHP.
